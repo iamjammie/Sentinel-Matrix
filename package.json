@@ -10,5 +10,5 @@
     "test:browser": "node tests/js/browser.test.js",
     "test:all": "node tests/js/engine.test.js && node tests/js/browser.test.js"
   },
-  "license": "SEE README"
+  "license": "MIT"
 }

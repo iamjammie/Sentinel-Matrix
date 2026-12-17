@@ -157,3 +157,7 @@ data import/export.
   fabricated CRE syntax.
 - **Threat-intelligence relevance** in gap prioritisation is only used when you import an intel
   dataset; otherwise it is marked *unknown*.
+
+## Licence
+
+MIT — see [`LICENSE`](LICENSE).
